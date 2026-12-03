@@ -50,6 +50,6 @@
     "sass-embedded": "~1.57.1",
     "stylelint": "^13.11.0",
     "web-worker": "^1.2.0",
-    "webpack-dev-server": "^4.9.2"
+    "webpack-dev-server": "^6.1.0"
   }
 }
